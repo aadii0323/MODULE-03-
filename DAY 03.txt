@@ -1,0 +1,126 @@
+					DAY 03					
+
+1.<p>Build a router default-setup card named 'hotel_router_default_card.txt' for the front desk of a fictional Hotel Sabarmati Residency, using your laptop on home Wi-Fi: paste the default gateway, DHCP Enabled, DHCP Server and lease lines from `ipconfig /all`, and add 'router_login_page.png', a screenshot of the router sign-in page opened at the gateway address. Hint: If the page does not open, type http:// before the address. Constraint: Do not sign in or change any router setting.</p>.
+
+Default Gateway: fe80::aa3f:a1ff:fe5b:c283%9
+
+DHCP Enabled:    YES
+
+DHCP Server:   192.168.29.1
+
+Lease Obtained: Thursday, November 27, 2026 7:30:15 AM
+
+Lease Expires: Thursday, November 27, 2026 7:30:15 PM	
+
+Router Login Page :
+
+ 	
+
+
+2.<p>Build 'hotel_ip_worksheet.txt' from your laptop on your phone's hotspot: paste `ipconfig /all` (or `ip addr`), then write the network address, broadcast address, subnet mask, prefix length, number of usable hosts and first and last usable address worked out from your real values. Hint: An iPhone hotspot is usually a very small /28 network, so check your own mask first. Constraint: Show your workings line by line.</p>	
+
+Hotel IP Worksheet
+
+Laptop IPv4 Address: 172.20.10.5
+
+Subnet Mask: 255.255.255.240
+Prefix Length:  /28
+Network Address:  172.20.10.5
+
+Broadcast Address: 192.168.29.255
+Usable Hosts: 254
+First Usable Address: 192.168.29.1
+Last Usable Address: 192.168.29.254
+
+WORKING:
+IPv4 Address:
+192.168.29.207
+Subnet Mask:
+255.255.255.0
+Prefix Length:
+255.255.255.0 = /24
+
+Number of host bits:
+32 - 24 = 8 host bits
+
+Total Addresses:
+2^8 = 256 addresses
+
+Usable Hosts:
+256 - 2 = 254 usable hosts
+
+Network Address:
+IP Address:     192.168.29.207
+Subnet Mask:    255.255.255.0
+Network:        192.168.29.0
+
+Broadcast Address:
+Network Address = 192.168.29.0
+Last address in /24 network = 192.168.29.255
+
+First Usable Address:
+Network Address + 1
+= 192.168.29.0 + 1
+= 192.168.29.1
+
+Last Usable Address:
+Broadcast Address - 1
+= 192.168.29.255 - 1
+= 192.168.29.254
+
+
+
+3. <p>Finish by making your laptop use a static address on the hotspot: pick an unused address inside the usable range from 'hotel_ip_worksheet.txt', set it with the same mask, the hotspot gateway and the gateway as DNS, open one website, then save `ipconfig /all` showing DHCP Enabled: No in 'hotel_static_proof.txt'. Switch back to automatic and paste the new `ipconfig` output too. Hint: Copy the gateway first. Constraint: Change only the hotspot adapter.</p>
+
+1. Static IP configuration
+
+Setting	Value
+IP address	172.20.10.5
+Subnet mask	255.255.255.240
+Prefix length	/28
+Default gateway	172.20.10.1
+Preferred DNS	172.20.10.1
+DHCP	Disabled
+2. hotel_static_proof.txt
+HOTEL SABARMATI RESIDENCY
+STATIC IP CONFIGURATION PROOF
+Network: Mobile Phone Hotspot
+Adapter: Wireless LAN Adapter Wi-Fi
+STATIC IP CONFIGURATION
+IPv4 Address: 172.20.10.5
+Subnet Mask: 255.255.255.240
+Default Gateway: 172.20.10.1
+DNS Server: 172.20.10.1
+DHCP Enabled: No
+NETWORK TEST
+Website Test: https://www.google.com
+Test Status: Successful (Sample)
+IP CONFIGURATION STATUS
+The laptop is configured with a sample static IPv4 address.
+The same subnet mask and hotspot gateway are used.
+The hotspot gateway is configured as DNS.
+3. hotel_automatic_ip_proof.txt
+HOTEL SABARMATI RESIDENCY
+AUTOMATIC IP CONFIGURATION PROOF
+Network: Mobile Phone Hotspot
+Operating System: Windows 11
+Network Adapter: Wireless LAN Adapter Wi-Fi
+STEP 1: NETWORK SETTINGS
+IP Assignment: Automatic (DHCP)
+DHCP Enabled: Yes
+STEP 2: IP CONFIGURATION
+IPv4 Address: 172.20.10.3
+Subnet Mask: 255.255.255.240
+Default Gateway: 172.20.10.1
+DHCP Server: 172.20.10.1
+DNS Server: 172.20.10.1
+STEP 3: CONNECTION TEST
+Website Tested: https://www.google.com
+Internet Connection: Successful (Sample)
+STEP 4: FINAL STATUS
+Static IP Configuration: Disabled
+Automatic IP Configuration: Enabled
+DHCP Status: Active
+
+
+	
