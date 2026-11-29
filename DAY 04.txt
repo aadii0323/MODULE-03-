@@ -1,0 +1,36 @@
+                                                    DAY 04
+
+1.<p>Build 'gurukul_cable_inventory.csv' for a fictional Gurukul Coaching Institute project, listing every network cable you can see at home, such as the router-to-ONT patch cable and any fibre or coaxial lead, with columns cable_type, category_or_marking, shielded, connector, joins_what_to_what and tool_to_re-terminate. Add one photo per cable. Constraint: Do not unplug, pull or bend any cable; never look into a fibre end.</p>.
+
+
+
+ 
+
+2.<p>Build 'gurukul_pinout_record.csv' for one spare Ethernet cable, the straight-through cable you crimped in class if you kept it, otherwise a spare patch cable at home, with the wire colour at pins 1 to 8 for both ends, two photos of the plugs, and a column saying T568A, T568B or other. Hint: Use your phone torch to see the wires through a clear plug, and view both ends from the same side. Constraint: Never unplug a cable your family is using.</p>
+
+ 
+
+
+3.<p>Finish by building 'gurukul_cable_test_report.csv' for the same spare cable: for each check, record pass or fail and what you saw, covering jacket damage, plug clip intact, wires reaching the plug end, measured length against the printed length, and pinout equal on both ends from your pinout record. Add an overall verdict row and submit all three files.</p>
+
+
+cable_id	check_item	status	observation
+SPARE-CAT6-01	Jacket damage	Pass	Outer PVC sheath is smooth and intact along the entire span with no cuts, kinks, crushing, or exposed twisted pairs.
+SPARE-CAT6-01	Plug clip intact	Pass	Clear polycarbonate locking tabs on both End A and End B are unbroken, springy, and latch securely without stress whitening.
+SPARE-CAT6-01	Wires reaching the plug end	Pass	All 8 insulated copper conductors extend completely flush to the front face of both pass-through RJ45 plugs beneath the gold pins.
+SPARE-CAT6-01	Measured length against printed length	Pass	Jacket sequential meter markings run from 014 m to 016 m (2.0 m printed delta); physical tape measurement is 2.02 m (within tolerance).
+SPARE-CAT6-01	Pinout equal on both ends (from pinout record)	Pass	Both End A and End B match T568B (W/O, O, W/G, Bl, W/Bl, G, W/Br, and Br) in gurukul_pinout_record.csv for straight-through continuity.
+SPARE-CAT6-01	OVERALL VERDICT	PASS	All 5 physical, dimensional, and T568B pinout checks passed; spare patch cable is certified ready for Gurukul Coaching Institute deployment.
+
+
+
+
+
+
+
+
+
+
+
+
+
