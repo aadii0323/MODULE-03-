@@ -1,0 +1,63 @@
+                                                                          DAY 01
+
+1.<p>Build a file named 'ca_wfh_device_inventory.csv' for a fictional CA firm, Mehta & Shah Associates, whose partner works from home like you. List at least five devices on your own home network, such as the modem or ONT, router, Wi-Fi access point, your laptop and phone, with columns device_name, role, wired_or_wifi and room. Hint: One box often does several jobs, so give it one row per role. Constraint: Look only; do not sign in to or change any device.</p>.
+
+ 
+
+2.<p>Prove which box in your inventory is the router. Save your laptop's network details to 'ca_wfh_laptop_details.txt' using `ipconfig /all` on Windows, or `ip addr` and `ip route` on Linux, then add a column named default_gateway to 'ca_wfh_device_inventory.csv' that holds the gateway address on the router row and stays empty on every other row.</p>.
+
+
+ Host Name . . . . . . . . . . . . : DESKTOP-I72705T
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+    Ethernet adapter Ethernet:
+
+    Connection-specific DNS Suffix  . :
+    Physical Address. . . . . . . . . : B0-83-FE-AC-3F-25
+   DHCP Enabled. . . . . . . . . . . : Yes
+     Autoconfiguration Enabled . . . . : Yes
+        Default Gateway . . . . . . . . . : fe80::aa3f:a1ff:fe5b:c283%9
+                                       192.168.29.1
+   DHCP Server . . . . . . . . . . . : 192.168.29.1
+   DHCPv6 IAID . . . . . . . . . . . : 162563070
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-31-ED-1A-3A-B0-83-FE-AC-3F-25
+   DNS Servers . . . . . . . . . . . : 192.168.29.1
+                                       2405:201:202a:a00c::c0a8:1d01
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+
+
+
+3.<p>Capture your laptop's network details a second time while it is connected to your own phone's hotspot, and save them to 'ca_wfh_hotspot_details.txt', so the phone now plays the role of modem and router together. Hint: Run the same command you used for 'ca_wfh_laptop_details.txt'. Constraint: The default gateway in this file must differ from the one in 'ca_wfh_laptop_details.txt'.</p>
+
+Host Name . . . . . . . . . . . . : DESKTOP-I72705T
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+Wireless LAN adapter Wi-Fi:
+Connection-specific DNS Suffix . : 
+Description . . . . . . . . . . . : Intel(R) Wi-Fi 6 AX201 160MHz
+Physical Address. . . . . . . . . : 3C-9C-0F-8A-42-1B
+DHCP Enabled. . . . . . . . . . . : Yes
+Autoconfiguration Enabled . . . . : Yes
+Link-local IPv6 Address . . . . . : fe80::a4b2:91c0:3f12:88e4%14(Preferred) 
+Subnet Mask . . . . . . . . . . . : 255.255.255.0
+Default Gateway . . . . . . . . . : 192.168.43.1
+DHCP Server . . . . . . . . . . . : 192.168.43.1
+DHCPv6 IAID . . . . . . . . . . . : 104610831
+DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2B-4E-9A-12-3C-9C-0F-8A-42-1B
+DNS Servers . . . . . . . . . . . : 192.168.43.1
+NetBIOS over Tcpip. . . . . . . . : Enabled
+
+
+4.Finish by drawing 'ca_wfh_network_map.jpg' (hand-drawn and photographed is fine) that shows every device from your inventory, the cable or Wi-Fi link between each pair, and the real default gateway address from your two text files. Submit the CSV, both text files and the map.
+
+ 
+
+
+
+
